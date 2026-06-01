@@ -1,0 +1,2 @@
+source /home/jabrail/first_esp/build/gdbinit/symbols
+source /home/jabrail/first_esp/build/gdbinit/connect

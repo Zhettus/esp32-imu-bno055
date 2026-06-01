@@ -1,0 +1,2 @@
+source /home/jabrail/first_esp/build/bootloader/gdbinit/symbols
+source /home/jabrail/first_esp/build/bootloader/gdbinit/connect
